@@ -29,4 +29,4 @@ make sure the base `Surfn` theme is present, then select **Surfn Tela** in your 
 
 ## License
 
-[LICENSE](./LICENSE) — Attribution-NonCommercial-ShareAlike 4.0 International.
+[LICENSE](./LICENSE) — GPL-3.0, following the [Tela](https://github.com/vinceliuice/Tela-icon-theme) upstream.
